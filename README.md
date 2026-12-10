@@ -1,20 +1,3 @@
-# Portfolio & Blog
-
-A responsive static portfolio and blog editor for GitHub Pages.
-
-## Setup
-
-GitHub Pages must be enabled for this repository:
-
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select `main` and the root (`/`) folder.
-4. Save.
-
-Your site will be available at:
-
-https://siddr2120.github.io/website/
-
 ## Usage
 
 - Use the pencil button to edit a tab.
