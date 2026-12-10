@@ -10,7 +10,9 @@ let state = loadState();
 let activeId = state.tabs[0]?.id;
 let editing = false;
 
-const tabsEl = document.queryElementById('tabs');
+// A typo here previously stopped the whole script from initializing, so none
+// of the page's buttons—including the editor toggle—received their handlers.
+const tabsEl = document.getElementById('tabs');
 const titleEl = document.getElementById('postTitle');
 const metaEl = document.getElementById('postMeta');
 const contentEl = document.getElementById('postContent');
@@ -118,7 +120,6 @@ function renderTabs() {
     item.addEventListener('dragstart', () => item.classList.add('dragging'));
     item.addEventListener('dragend', () => item.classList.remove('dragging'));
     item.addEventListener('dragover', event => {
-      event.preventEvent?.();
       event.preventDefault();
       const dragging = document.querySelector('.tab.dragging');
       if (!dragging || dragging === item) return;
